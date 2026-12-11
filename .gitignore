@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+data/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+mfa-test-error.txt
